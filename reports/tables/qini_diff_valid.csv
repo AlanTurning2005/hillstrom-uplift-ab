@@ -1,0 +1,13 @@
+pair,pair_role,model,versus,diff,ci_low,ci_high
+Womens E-Mail vs No E-Mail,primary,s_learner,response_cv,0.017218912134349895,-0.01671431461193341,0.056609610523435466
+Womens E-Mail vs No E-Mail,primary,s_learner,random,0.04705556916297905,0.0041048238232553715,0.09328346933933748
+Womens E-Mail vs No E-Mail,primary,t_learner,response_cv,0.012242514788764744,-0.023175147009875722,0.05155037773294027
+Womens E-Mail vs No E-Mail,primary,t_learner,random,0.0420791718173939,-0.003823543960356467,0.09007728219067684
+Womens E-Mail vs No E-Mail,primary,x_learner,response_cv,0.017221886054248847,-0.0178461546987771,0.054455107612501025
+Womens E-Mail vs No E-Mail,primary,x_learner,random,0.047058543082878004,0.00142725086568227,0.095485644493303
+Mens E-Mail vs No E-Mail,exploratory,s_learner,response_cv,-0.014934272637137664,-0.04479342473490567,0.016135131899036023
+Mens E-Mail vs No E-Mail,exploratory,s_learner,random,0.02317725984616123,-0.024023721944710884,0.07037738316339374
+Mens E-Mail vs No E-Mail,exploratory,t_learner,response_cv,-0.034839871673559245,-0.0748104875272109,0.0018054637863697892
+Mens E-Mail vs No E-Mail,exploratory,t_learner,random,0.0032716608097396517,-0.046505555692541285,0.050369333315518364
+Mens E-Mail vs No E-Mail,exploratory,x_learner,response_cv,-0.025977174313559438,-0.056006778815896,0.003502348941727846
+Mens E-Mail vs No E-Mail,exploratory,x_learner,random,0.012134358169739456,-0.035425965320824,0.057866726227019875

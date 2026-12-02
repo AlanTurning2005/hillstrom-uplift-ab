@@ -1,0 +1,3 @@
+pair,pair_role,chosen_model,valid_qini,rule,beats_response_ci
+Womens E-Mail vs No E-Mail,primary,x_learner,0.07156074637103405,highest_valid_qini_among_s_t_x_learners,False
+Mens E-Mail vs No E-Mail,exploratory,s_learner,0.026949369892289025,highest_valid_qini_among_s_t_x_learners,False

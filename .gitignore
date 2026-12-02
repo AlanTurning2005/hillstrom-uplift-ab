@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+data/raw/
+data/processed/
+*.duckdb
+*.duckdb.wal
+.ipynb_checkpoints/
+
+# personal learning notes (not published)
+notes/
+
+# AI-assisted workflow files (kept locally, not published)
+.harness/
+AGENTS.md
+GEMINI.md

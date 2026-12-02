@@ -1,0 +1,3 @@
+pair,pair_role,uplift_model,baseline_model,k_grid,n_boot,seed,split_sha256
+Womens E-Mail vs No E-Mail,primary,x_learner,response_cv,"[0.1, 0.2, 0.3, 0.5, 1.0]",1000,42,fe8502aef7726bcfda7d12c68b9882843813035a2536a29eb79a49352a9bceb5
+Mens E-Mail vs No E-Mail,exploratory,s_learner,response_cv,"[0.1, 0.2, 0.3, 0.5, 1.0]",1000,42,fe8502aef7726bcfda7d12c68b9882843813035a2536a29eb79a49352a9bceb5

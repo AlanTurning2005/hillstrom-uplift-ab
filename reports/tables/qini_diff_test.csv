@@ -1,0 +1,5 @@
+pair,pair_role,uplift_model,versus,diff,ci_low,ci_high,n_boot,seed
+Womens E-Mail vs No E-Mail,primary,x_learner,response_cv,0.003138468626223155,-0.03495765221306239,0.041095959600422685,1000,42
+Womens E-Mail vs No E-Mail,primary,x_learner,random,0.03998267063689771,-0.008747379866383558,0.08641065366459814,1000,42
+Mens E-Mail vs No E-Mail,exploratory,s_learner,response_cv,-0.01379494207651803,-0.04312349116190527,0.016494748840320546,1000,42
+Mens E-Mail vs No E-Mail,exploratory,s_learner,random,-0.018740107000053303,-0.06780733662549274,0.0280846868152627,1000,42

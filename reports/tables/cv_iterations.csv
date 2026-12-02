@@ -1,0 +1,17 @@
+pair,pair_role,model,submodel,best_iteration,fold_iterations,hit_cap
+Womens E-Mail vs No E-Mail,primary,response_cv,mu1,55,"[48, 55, 70, 72, 39]",False
+Womens E-Mail vs No E-Mail,primary,s_learner,mu,85,"[66, 50, 87, 85, 121]",False
+Womens E-Mail vs No E-Mail,primary,t_learner,mu0,56,"[34, 63, 56, 40, 57]",False
+Womens E-Mail vs No E-Mail,primary,t_learner,mu1,55,"[48, 55, 70, 72, 39]",False
+Womens E-Mail vs No E-Mail,primary,x_learner,mu0,56,"[34, 63, 56, 40, 57]",False
+Womens E-Mail vs No E-Mail,primary,x_learner,mu1,55,"[48, 55, 70, 72, 39]",False
+Womens E-Mail vs No E-Mail,primary,x_learner,tau0,30,"[43, 30, 56, 27, 14]",False
+Womens E-Mail vs No E-Mail,primary,x_learner,tau1,38,"[47, 38, 8, 56, 16]",False
+Mens E-Mail vs No E-Mail,exploratory,response_cv,mu1,46,"[38, 65, 46, 47, 41]",False
+Mens E-Mail vs No E-Mail,exploratory,s_learner,mu,73,"[71, 73, 59, 105, 105]",False
+Mens E-Mail vs No E-Mail,exploratory,t_learner,mu0,56,"[34, 63, 56, 40, 57]",False
+Mens E-Mail vs No E-Mail,exploratory,t_learner,mu1,46,"[38, 65, 46, 47, 41]",False
+Mens E-Mail vs No E-Mail,exploratory,x_learner,mu0,56,"[34, 63, 56, 40, 57]",False
+Mens E-Mail vs No E-Mail,exploratory,x_learner,mu1,46,"[38, 65, 46, 47, 41]",False
+Mens E-Mail vs No E-Mail,exploratory,x_learner,tau0,6,"[1, 29, 6, 27, 6]",False
+Mens E-Mail vs No E-Mail,exploratory,x_learner,tau1,15,"[13, 1, 27, 64, 15]",False
